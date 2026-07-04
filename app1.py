@@ -30,7 +30,7 @@ def load_data():
 df = load_data()
 
 # --- Sidebar: User Capabilities ---
-st.sidebar.image("https://cdn-icons-png.flaticon.com/512/924/924514.png", width=100) # Placeholder coffee icon
+st.sidebar.image("https://i.pinimg.com/736x/f8/56/1e/f8561ea80e14bd1989b4fe87736e1468.jpg", width=100) # Placeholder coffee icon
 st.sidebar.title("Dashboard Controls")
 
 # 1. Revenue vs Quantity Toggle
@@ -72,8 +72,8 @@ filtered_df = df[
 ]
 
 # --- Main Dashboard Layout ---
-st.title("☕ Afficionado Coffee Roasters: Temporal Demand Analysis")
-st.markdown("Optimize staff scheduling, operational hours, and store-level performance using interactive transaction data.")
+st.title("☕ Afficionado Coffee Roasters: Revenue, Staff and Demand Analysis")
+st.markdown("Optimize staff scheduling, operational hours, and store-level performance using transactional data.")
 
 # --- Top Level KPIs ---
 col1, col2, col3, col4 = st.columns(4)
