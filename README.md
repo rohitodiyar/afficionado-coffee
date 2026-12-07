@@ -26,6 +26,7 @@ Deployment: Streamlit Community Cloud
 └── README.md                         
 
 **To run this project locally on your machine, follow these steps:**
+
 1. Clone the repository:
     git clone https://github.com/rohitodiyar/afficionado-coffee.git
     cd afficionado-coffee
@@ -34,4 +35,9 @@ Deployment: Streamlit Community Cloud
      pip install -r requirements.txt
 
 3. Launch the Streamlit application:
-     python -m streamlit run app1.py   
+     python -m streamlit run app1.py
+
+                               OR
+
+   FOLLOW THIS LINK TO OPEN THE APP
+   https://afficionado-coffee-app1-0miylf.streamlit.app/
